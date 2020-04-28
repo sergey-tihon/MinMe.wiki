@@ -9,7 +9,7 @@ Listed only file types discovered inside real documents
 | *.bmp    | ✅             | ✅         |
 | *.png    | ✅             | ✅         |
 | *.jpeg   | ✅             | ✅         |
-| *.tiff   | ✅             | ⛔️         |
+| *.tiff   | ✅             | ⛔️💔       |
 | *.emf    | ✅             | ⛔️         |
 | *.wmf    | ✅             | ⛔️         |
 | *.svg    | ⛔️             | ⛔️         |
