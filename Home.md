@@ -13,3 +13,4 @@ Listed only file types discovered inside real documents
 | *.emf    | ✅             | ⛔️         |
 | *.wmf    | ✅             | ⛔️         |
 | *.svg    | ⛔️             | ⛔️         |
+| *.wdp    |                |            |
